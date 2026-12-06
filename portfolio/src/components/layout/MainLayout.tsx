@@ -3,9 +3,9 @@ import Header from "../ui/Header";
 
 const MainLayout = () => {
 	return (
-		<div className="min-h-screen flex flex-col">
+		<div className="min-h-screen flex flex-col p-5">
 			<Header />
-			<main className="flex-1">
+			<main className="my-5 flex-1">
 				<Outlet />
 			</main>
 		</div>
